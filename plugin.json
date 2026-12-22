@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "antigravity-agency-kit",
+  "displayName": "AI Agency Kit",
+  "version": "1.0.0",
+  "description": "Turnkey AI agency starter kit for Google Antigravity: onboarding wizard, 5 agency agents, 8 skills, and proactive feature & subscription coaching.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Запусти /agency-start и настрой мне AI-агентство под мою подписку и нишу",
+    "Разбери мой тариф Google AI и покажи, какие включённые возможности я ещё не использую",
+    "Подбери оптимальный режим оркестрации (Orchestrator, /swarm, /boost, /teamwork) под мою задачу"
+  ],
+  "author": {
+    "name": "Pavel Dumbrao",
+    "url": "https://github.com/PavelDumbrao"
+  },
+  "homepage": "https://github.com/PavelDumbrao/antigravity-agency-kit",
+  "repository": "https://github.com/PavelDumbrao/antigravity-agency-kit",
+  "license": "MIT",
+  "keywords": [
+    "agency",
+    "onboarding",
+    "orchestration",
+    "skills",
+    "google-ai-ultra",
+    "google-ai-pro",
+    "workflow",
+    "automation"
+  ]
+}
